@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 LABEL maintainer="kusanagi@prime-strategy.co.jp"
 
 COPY files/my.cnf /etc/my.cnf 
@@ -14,7 +14,7 @@ RUN : \
     && apk add --no-cache \
         tar \
         mariadb-client \
-        postgresql16-client \
+        postgresql17-client \
         git \
         expat \
     && addgroup -g 1000 kusanagi \
